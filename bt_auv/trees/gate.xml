@@ -1,0 +1,17 @@
+<root BTCPP_format="4">
+
+  <BehaviorTree ID="MainTree">
+
+      <Sequence>
+
+        <DiveToDepth/>
+
+        <PassGate/>
+
+        <StopThrusters/>
+
+      </Sequence>
+
+  </BehaviorTree>
+
+</root>
